@@ -1,4 +1,12 @@
 package com.pluralsight;
 
-public class MenuItem {
+import java.math.BigDecimal;
+
+public abstract class MenuItem {
+
+    public MenuItem() {
+    }
+
+    public abstract BigDecimal getPrice();
+
 }
