@@ -3,7 +3,7 @@ package com.pluralsight;
 import java.math.BigDecimal;
 import java.util.List;
 
-public class Taco {
+public class Taco extends MenuItem {
     private String shellType;
     private String size;
     private boolean covered;
@@ -15,10 +15,12 @@ public class Taco {
         this.covered = covered;
     }
 
-    public BigDecimal getPrice(){
-        return null;
-    }
     public void addTopping(Topping topping){
         toppings.add(topping);
+    }
+
+    @Override
+    public BigDecimal getPrice() {
+        return null;
     }
 }
