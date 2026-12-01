@@ -37,7 +37,7 @@ public class UserInterface {
                         "3- Taco" +
                         "Burrito");
         String sizeChoice = myScanner.nextLine();
-                System.out.println("Select Meat. Select the same meat twice if you want extra:" +
+                System.out.println("Select meat. Select multiple times if you want extra:" +
                         " carne asada" +
                         "al pastor" +
                         "carnistas" +
@@ -45,6 +45,33 @@ public class UserInterface {
                         "chorizo" +
                         "pescado");
         String meatChoice = myScanner.nextLine();
+                System.out.println("Please select cheese. Select multiple times if you want extra:" +
+                        "queso fresco" +
+                        "oaxaca" +
+                        "cotija" +
+                        "cheddar");
+        String cheezeChoice = myScanner.nextLine();
+                System.out.println("Please select the regular toppings for your taco:" +
+                        "lettuce" +
+                        "cilantro" +
+                        "onions" +
+                        "tomatoes" +
+                        "jalapenos" +
+                        "radishes" +
+                        "pico de gallo" +
+                        "guacamole" +
+                        "corn" +
+                        "lime wedges");
+        String toppingsChoice = myScanner.nextLine();
+                System.out.println("Please select any sauces you want:" +
+                        "salsa verde" +
+                        "salsa roja" +
+                        "chipotle" +
+                        "habanero" +
+                        "diablo");
+        String sauceChoice = myScanner.nextLine();
+                System.out.println("Would you like the taco/burrito covered in salsa and queso?");
+        String coveredChoice = myScanner.nextLine();
 
 
             }
