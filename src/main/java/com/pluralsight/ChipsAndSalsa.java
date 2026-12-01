@@ -10,8 +10,17 @@ public class ChipsAndSalsa extends MenuItem{
         this.salsaType = salsaType;
     }
 
+    public String getSalsaType() {
+        return salsaType;
+    }
+
     @Override
     public BigDecimal getPrice() {
         return null;
+    }
+
+    @Override
+    public String getDescription() {
+        return "";
     }
 }
