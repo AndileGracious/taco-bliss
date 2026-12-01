@@ -39,7 +39,15 @@ public class Taco extends MenuItem {
 
     @Override
     public BigDecimal getPrice() {
-        return null;
+        BigDecimal price = new BigDecimal("0");
+        if (size.equalsIgnoreCase("Single")){
+            price = new BigDecimal("3.50");
+            BigDecimal   meatPrice = new BigDecimal("1.00");
+           BigDecimal extraMeatPrice = new BigDecimal("0.50");
+           BigDecimal cheesePrice = new BigDecimal("0.75");
+           BigDecimal extraCheesePrice = new BigDecimal("0.30");
+        }
+        return price;
     }
 
     @Override
