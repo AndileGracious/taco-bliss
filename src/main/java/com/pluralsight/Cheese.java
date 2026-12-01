@@ -9,7 +9,7 @@ public class Cheese extends PremiumTopping{
     }
 
     @Override
-    public BigDecimal getPrice() {
-        return super.getPrice();
+    public BigDecimal getPrice(String size) {
+        return null;
     }
 }

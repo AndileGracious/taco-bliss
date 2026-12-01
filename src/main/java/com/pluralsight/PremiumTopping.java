@@ -10,7 +10,7 @@ public class PremiumTopping extends Topping{
         this.extra = extra;
     }
 
-    public BigDecimal getPrice(){
+    public BigDecimal getPrice(String size){
         return null;
     }
 }

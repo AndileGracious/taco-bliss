@@ -8,7 +8,9 @@ public abstract class Topping {
     public Topping(String name) {
         this.name = name;
     }
-    public abstract BigDecimal getPrice();
+    public abstract BigDecimal getPrice(String size);
 
-
+    public String toString() {
+        return name;
+    }
 }
