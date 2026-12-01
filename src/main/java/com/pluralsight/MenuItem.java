@@ -9,4 +9,8 @@ public abstract class MenuItem {
 
     public abstract BigDecimal getPrice();
 
+    public abstract String getDescription();
+
+
+
 }

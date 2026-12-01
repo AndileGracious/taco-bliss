@@ -12,8 +12,21 @@ public class Drink extends MenuItem{
         this.flavor = flavor;
     }
 
+    public String getSize() {
+        return size;
+    }
+
+    public String getFlavor() {
+        return flavor;
+    }
+
     @Override
     public BigDecimal getPrice() {
         return null;
+    }
+
+    @Override
+    public String getDescription() {
+        return "";
     }
 }
