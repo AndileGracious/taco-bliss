@@ -1,13 +1,18 @@
 package com.pluralsight;
 
 import java.math.BigDecimal;
+import java.util.ArrayList;
 import java.util.List;
 
 public class Order {
     private List<MenuItem>items;
 
-    public Order(List<MenuItem> items) {
-        this.items = items;
+    public Order(){
+        this.items = new ArrayList<>();
+    }
+
+    public List<MenuItem> getItems() {
+        return items;
     }
 
     public BigDecimal getTotal(){
@@ -20,5 +25,16 @@ public class Order {
 
     public boolean isEmpty(){
         return false;
+    }
+
+    public String getDescription(){
+        return "";
+    }
+
+    @Override
+    public String toString() {
+        return "Order{" +
+                "items=" + items +
+                '}';
     }
 }
