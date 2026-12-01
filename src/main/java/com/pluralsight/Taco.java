@@ -46,4 +46,9 @@ public class Taco extends MenuItem {
     public String toString() {
         return (shellType  + "|" + size + "|" + covered + "|" + toppings);
     }
+
+    @Override
+    public String getDescription() {
+        return "";
+    }
 }
