@@ -4,23 +4,56 @@ import java.util.Scanner;
 
 public class UserInterface {
     public static void main(String[] args) {
+// HOME SCREEN
+// Used Scanner method to prompt the user for input(Choice)
+// Use the if statement to show what will happen next
+// Order Screen options included in the choice 1 option
+
 
         System.out.println("Hello! Welcome to our Taco Bliss. Please select an option: ");
         System.out.println("1 - New Order");
         System.out.println("0 - Exit the Application");
-
-// Used Scanner method to prompt the user for input(Choice)
-// Use the if statement to show what will happen next
 
         Scanner myScanner = new Scanner(System.in);
         String choice = myScanner.nextLine();
 
         if (choice.equals("1")){
             System.out.println("Going to Order Screen");
+            System.out.println("Please build your order by selecting the choices below:");
+            System.out.println("1 - Add Taco");
+            System.out.println("2 - Add Drink");
+            System.out.println("3 - Add ChipsAndSalsa");
+            System.out.println("4 - Checkout");
+            System.out.println("0 - Cancel Order");
+            String orderChoice = myScanner.nextLine();
+
+            if (orderChoice.equals("1")){
+                System.out.println("Select your shell: corn" +
+                        "flour" +
+                        "hard shell" +
+                        "bowl");
+        String shellChoice = myScanner.nextLine();
+                System.out.println("Select taco size: Single" +
+                        "3- Taco" +
+                        "Burrito");
+        String sizeChoice = myScanner.nextLine();
+                System.out.println("Select Meat. Select the same meat twice if you want extra:" +
+                        " carne asada" +
+                        "al pastor" +
+                        "carnistas" +
+                        "pollo" +
+                        "chorizo" +
+                        "pescado");
+        String meatChoice = myScanner.nextLine();
+
+
+            }
+
         }
         else if (choice.equals("0")){
             System.out.println("You have exited the Application");
         }
+
 
     }
 }
