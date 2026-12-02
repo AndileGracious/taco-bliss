@@ -49,10 +49,19 @@ public class Taco extends MenuItem {
 
         } else if (size.equalsIgnoreCase("3-Taco")) {
             price = new BigDecimal("9.00");
-            BigDecimal   meatPrice = new BigDecimal("2.00");
+            BigDecimal meatPrice = new BigDecimal("2.00");
             BigDecimal extraMeatPrice = new BigDecimal("1.00");
             BigDecimal cheesePrice = new BigDecimal("1.50");
             BigDecimal extraCheesePrice = new BigDecimal("0.60");
+        }
+
+           else if (size.equalsIgnoreCase("Burrito")) {
+                price = new BigDecimal("8.50");
+                BigDecimal   meatPrice = new BigDecimal("3.00");
+                BigDecimal extraMeatPrice = new BigDecimal("1.50");
+                BigDecimal cheesePrice = new BigDecimal("2.25");
+                BigDecimal extraCheesePrice = new BigDecimal("0.90");
+
 
 
 
