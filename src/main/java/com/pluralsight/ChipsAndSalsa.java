@@ -16,7 +16,8 @@ public class ChipsAndSalsa extends MenuItem{
 
     @Override
     public BigDecimal getPrice() {
-        return null;
+        BigDecimal price = new BigDecimal("1.50");
+        return price;
     }
 
     @Override
