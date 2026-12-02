@@ -94,6 +94,8 @@ public class UserInterface {
                         "medium salsa" +
                         "hot salsa");
         String salsaChoice = myScanner.nextLine();
+        ChipsAndSalsa chips = new ChipsAndSalsa(salsaChoice);
+        order.addItem(chips);
 
             } else if (orderChoice.equalsIgnoreCase("4")) {
                 if(order.getDescription().isEmpty()){
