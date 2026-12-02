@@ -15,6 +15,7 @@ public class UserInterface {
         System.out.println("0 - Exit the Application");
 
         Scanner myScanner = new Scanner(System.in);
+        Order order = new Order();
         String choice = myScanner.nextLine();
 
         if (choice.equals("1")){
@@ -78,6 +79,14 @@ public class UserInterface {
                         "Medium" +
                         "Large");
         String drinkChoice = myScanner.nextLine();
+                System.out.println("Please select drink type: " +
+                        "cola" +
+                        "lemonade" +
+                        "iced tea" +
+                        "water");
+        String drinkType = myScanner.nextLine();
+        Drink drink = new Drink(drinkChoice, drinkType);
+        order.addItem(drink);
 
             } else if (orderChoice.equalsIgnoreCase("3")) {
                 System.out.println("Please select the type of salsa you want:" +
@@ -86,6 +95,18 @@ public class UserInterface {
                         "hot salsa");
         String salsaChoice = myScanner.nextLine();
 
+            } else if (orderChoice.equalsIgnoreCase("4")) {
+                if(order.getDescription().isEmpty()){
+                    System.out.println("Oops we cannot checkout an empty order");
+                }
+                if(!order.getDescription().isEmpty()){
+                    System.out.println("Taco Bliss Recept");
+                    System.out.println(order.getDescription());
+                    System.out.println("Total: " + order.getTotal());
+                    ReceiptWriter receiptWriter = new ReceiptWriter();
+                    receiptWriter.saveReceipt(order);
+                }
+                
             }
 
         }
