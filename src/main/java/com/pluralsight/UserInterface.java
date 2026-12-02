@@ -79,6 +79,13 @@ public class UserInterface {
                         "Large");
         String drinkChoice = myScanner.nextLine();
 
+            } else if (orderChoice.equalsIgnoreCase("3")) {
+                System.out.println("Please select the type of salsa you want:" +
+                        "mild salsa" +
+                        "medium salsa" +
+                        "hot salsa");
+        String salsaChoice = myScanner.nextLine();
+
             }
 
         }
