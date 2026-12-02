@@ -22,7 +22,18 @@ public class Drink extends MenuItem{
 
     @Override
     public BigDecimal getPrice() {
-        return null;
+        BigDecimal price = new BigDecimal("0");
+        if (size.equalsIgnoreCase("Small")){
+            price = new BigDecimal ("2.00");
+        }
+        else if (size.equalsIgnoreCase("Medium")) {
+            price = new BigDecimal("2.50");
+        }
+        else if (size.equalsIgnoreCase("Large")) {
+            price = new BigDecimal("3.00");
+
+        }
+        return price;
     }
 
     @Override
