@@ -72,7 +72,12 @@ public class UserInterface {
         String sauceChoice = myScanner.nextLine();
                 System.out.println("Would you like the taco/burrito covered in salsa and queso?");
         String coveredChoice = myScanner.nextLine();
-
+            } else if (orderChoice.equalsIgnoreCase("2")) {
+                System.out.println("Please select the drink size:" +
+                        "Small" +
+                        "Medium" +
+                        "Large");
+        String drinkChoice = myScanner.nextLine();
 
             }
 
