@@ -8,6 +8,6 @@ public class RegularTopping extends Topping{
         super(name);
     }
     public BigDecimal getPrice(String size){
-        return null;
+        return new BigDecimal("0.00");
     }
 }

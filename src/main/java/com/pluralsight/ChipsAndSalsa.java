@@ -22,6 +22,6 @@ public class ChipsAndSalsa extends MenuItem{
 
     @Override
     public String getDescription() {
-        return "";
+        return "Chips and Salsa- " + salsaType;
     }
 }

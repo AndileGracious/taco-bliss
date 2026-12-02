@@ -16,7 +16,12 @@ public class Order {
     }
 
     public BigDecimal getTotal(){
-        return null;
+        BigDecimal total = new BigDecimal("0.00");
+        for (MenuItem item : items) {
+            total = total.add(item.getPrice());
+
+        }
+        return total;
     }
 
     public void addItem(MenuItem item){
@@ -24,11 +29,16 @@ public class Order {
     }
 
     public boolean isEmpty(){
-        return false;
+        return items.isEmpty();
     }
 
     public String getDescription(){
-        return "";
+        String description = "";
+        for (MenuItem item : items) {
+            description = description + item.getDescription() + "\n";
+
+        }
+        return description;
     }
 
     @Override

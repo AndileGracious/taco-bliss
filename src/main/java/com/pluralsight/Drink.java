@@ -38,6 +38,6 @@ public class Drink extends MenuItem{
 
     @Override
     public String getDescription() {
-        return "";
+        return size + "" + flavor + " Drink";
     }
 }

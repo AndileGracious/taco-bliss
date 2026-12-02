@@ -15,7 +15,7 @@ public abstract class PremiumTopping extends Topping{
     }
 
     public BigDecimal getPrice(String size){
-        return null;
+        return new BigDecimal("0.00");
     }
 
     @Override
