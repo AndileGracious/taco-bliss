@@ -51,7 +51,7 @@ public class UserInterface {
                         "oaxaca" +
                         "cotija" +
                         "cheddar");
-        String cheezeChoice = myScanner.nextLine();
+        String cheeseChoice = myScanner.nextLine();
                 System.out.println("Please select the regular toppings for your taco:" +
                         "lettuce" +
                         "cilantro" +
@@ -73,6 +73,17 @@ public class UserInterface {
         String sauceChoice = myScanner.nextLine();
                 System.out.println("Would you like the taco/burrito covered in salsa and queso?");
         String coveredChoice = myScanner.nextLine();
+
+        Taco taco = new Taco(shellChoice, sizeChoice, coveredChoice.equalsIgnoreCase("yes"));
+        taco.addTopping(new Meat(meatChoice, false));
+        taco.addTopping(new Cheese(cheeseChoice,false));
+        taco.addTopping(new RegularTopping(sauceChoice));
+        taco.addTopping(new RegularTopping(toppingsChoice));
+
+        order.addItem(taco);
+
+
+
             } else if (orderChoice.equalsIgnoreCase("2")) {
                 System.out.println("Please select the drink size:" +
                         "Small" +
@@ -88,6 +99,7 @@ public class UserInterface {
         Drink drink = new Drink(drinkChoice, drinkType);
         order.addItem(drink);
 
+
             } else if (orderChoice.equalsIgnoreCase("3")) {
                 System.out.println("Please select the type of salsa you want:" +
                         "mild salsa" +
@@ -99,7 +111,7 @@ public class UserInterface {
 
             } else if (orderChoice.equalsIgnoreCase("4")) {
                 if(order.getDescription().isEmpty()){
-                    System.out.println("Oops we cannot checkout an empty order");
+                    System.out.println("Oops, we cannot checkout an empty order!");
                 }
                 if(!order.getDescription().isEmpty()){
                     System.out.println("Taco Bliss Recept");
