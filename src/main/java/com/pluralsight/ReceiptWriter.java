@@ -4,6 +4,9 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
+import java.io.File;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 public class ReceiptWriter {
 
@@ -14,9 +17,16 @@ public class ReceiptWriter {
 
         try {
 
-            FileWriter fileWriter = new FileWriter("receipts.txt", true);
+            File receiptsFolder = new File("receipts");
+            receiptsFolder.mkdirs();
+            LocalDateTime now = LocalDateTime.now();
+            DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss");
+            String fileName = now.format(formatter) + ".txt";
+            FileWriter fileWriter = new FileWriter("receipts/" + fileName);
+
+
             fileWriter.write("Taco Bliss Receipt\n");
-            fileWriter.write(order.toString() + "\n");
+            fileWriter.write(order.getDescription() + "\n");
             fileWriter.write("Total: " + order.getTotal() + "\n");
             fileWriter.close();
 
