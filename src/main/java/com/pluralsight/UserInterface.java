@@ -1,5 +1,6 @@
 package com.pluralsight;
 
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class UserInterface {
@@ -18,7 +19,7 @@ public class UserInterface {
         Order order = new Order();
         String choice = myScanner.nextLine();
 
-        if (choice.equals("1")){
+        if (choice.equals("1")) {
             System.out.println("Going to Order Screen");
             System.out.println("Please build your order by selecting the choices below:");
             System.out.println("1 - Add Taco");
@@ -28,106 +29,151 @@ public class UserInterface {
             System.out.println("0 - Cancel Order");
             String orderChoice = myScanner.nextLine();
 
-            if (orderChoice.equals("1")){
-                System.out.println("Select your shell: corn" +
-                        "flour" +
-                        "hard shell" +
-                        "bowl");
-        String shellChoice = myScanner.nextLine();
-                System.out.println("Select taco size: Single" +
-                        "3- Taco" +
-                        "Burrito");
-        String sizeChoice = myScanner.nextLine();
-                System.out.println("Select meat. Select multiple times if you want extra:" +
-                        " carne asada" +
-                        "al pastor" +
-                        "carnistas" +
-                        "pollo" +
-                        "chorizo" +
-                        "pescado");
-        String meatChoice = myScanner.nextLine();
-                System.out.println("Please select cheese. Select multiple times if you want extra:" +
-                        "queso fresco" +
-                        "oaxaca" +
-                        "cotija" +
-                        "cheddar");
-        String cheeseChoice = myScanner.nextLine();
-                System.out.println("Please select the regular toppings for your taco:" +
-                        "lettuce" +
-                        "cilantro" +
-                        "onions" +
-                        "tomatoes" +
-                        "jalapenos" +
-                        "radishes" +
-                        "pico de gallo" +
-                        "guacamole" +
-                        "corn" +
-                        "lime wedges");
-        String toppingsChoice = myScanner.nextLine();
-                System.out.println("Please select any sauces you want:" +
-                        "salsa verde" +
-                        "salsa roja" +
-                        "chipotle" +
-                        "habanero" +
-                        "diablo");
-        String sauceChoice = myScanner.nextLine();
-                System.out.println("Would you like the taco/burrito covered in salsa and queso?");
-        String coveredChoice = myScanner.nextLine();
 
-        Taco taco = new Taco(shellChoice, sizeChoice, coveredChoice.equalsIgnoreCase("yes"));
-        taco.addTopping(new Meat(meatChoice, false));
-        taco.addTopping(new Cheese(cheeseChoice,false));
-        taco.addTopping(new RegularTopping(sauceChoice));
-        taco.addTopping(new RegularTopping(toppingsChoice));
+            if (orderChoice.equals("1")) {
+                System.out.println("Select your shell:\n" +
+                        " corn\n" +
+                        "flour\n" +
+                        "hard shell\n" +
+                        "bowl\n");
+                String shellChoice = myScanner.nextLine();
+                System.out.println("Select taco size:\n" +
+                        " Single\n" +
+                        "3- Taco\n" +
+                        "Burrito\n");
+                String sizeChoice = myScanner.nextLine();
+                System.out.println("Select meat.\n" +
+                        " carne asada\n" +
+                        "al pastor\n" +
+                        "carnistas\n" +
+                        "pollo\n" +
+                        "chorizo\n" +
+                        "pescado\n");
+                String meatChoice = myScanner.nextLine();
+                System.out.println("Would you like extra meat? Answer with yes or no.");
+                String extraMeat = myScanner.nextLine();
 
-        order.addItem(taco);
+                ArrayList<String> extraMeats = new ArrayList<>();
+                String extraMeatChoice = "";
+                while (extraMeat.equalsIgnoreCase("yes")){
+                    System.out.println("Select extra meat:\ncarne asada\nal pastor\ncarnitas\nnpollo\nchorizo\npescado\n");
+                    extraMeatChoice = myScanner.nextLine();
+                    extraMeats.add(extraMeatChoice);
+                    System.out.println("Would you like extra meat? Answer with yes or no.");
+                    extraMeat = myScanner.nextLine();
+                }
 
+
+
+                System.out.println("Please select cheese.\n" +
+                        "queso fresco\n" +
+                        "oaxaca\n" +
+                        "cotija\n" +
+                        "cheddar\n");
+                String cheeseChoice = myScanner.nextLine();
+                System.out.println("Would you like extra cheese? Answer with yes or no.");
+                String extraCheese = myScanner.nextLine();
+                ArrayList<String>extraCheeses = new ArrayList<>();
+                String extraCheeseChoice = "";
+                while (extraCheese.equalsIgnoreCase("yes")){
+                    System.out.println("Select extra cheese.\nqueso fresco\noaxaca\ncotija\nchedar\n");
+                    extraCheeseChoice = myScanner.nextLine();
+                    extraCheeses.add(extraCheeseChoice);
+                    System.out.println("Would you like extra cheese? Answer yes or no.");
+                    extraCheese = myScanner.nextLine();
+                }
+
+
+
+                System.out.println("Please select the regular toppings for your taco:\n" +
+                        "lettuce\n" +
+                        "cilantro\n" +
+                        "onions\n" +
+                        "tomatoes\n" +
+                        "jalapenos\n" +
+                        "radishes\n" +
+                        "pico de gallo\n" +
+                        "guacamole\n" +
+                        "corn\n" +
+                        "lime wedges\n");
+                String toppingsChoice = myScanner.nextLine();
+                System.out.println("Please select any sauces you want:\n" +
+                        "salsa verde\n" +
+                        "salsa roja\n" +
+                        "chipotle\n" +
+                        "habanero\n" +
+                        "diablo\n");
+                String sauceChoice = myScanner.nextLine();
+                System.out.println("Would you like the taco/burrito covered in salsa and queso? Please answer with yes or no.");
+                String coveredChoice = myScanner.nextLine();
+
+                Taco taco = new Taco(shellChoice, sizeChoice, coveredChoice.equalsIgnoreCase("yes"));
+                taco.addTopping(new Meat(meatChoice, false));
+                for (String meat : extraMeats) {
+                    taco.addTopping(new Meat(meat, true));
+
+                }
+                taco.addTopping(new Cheese(cheeseChoice, false));
+                for (String cheese : extraCheeses) {
+                    taco.addTopping(new Cheese(cheese, true));
+
+                }
+
+
+
+
+                taco.addTopping(new RegularTopping(sauceChoice));
+                taco.addTopping(new RegularTopping(toppingsChoice));
+
+                order.addItem(taco);
 
 
             } else if (orderChoice.equalsIgnoreCase("2")) {
-                System.out.println("Please select the drink size:" +
-                        "Small" +
-                        "Medium" +
-                        "Large");
-        String drinkChoice = myScanner.nextLine();
-                System.out.println("Please select drink type: " +
-                        "cola" +
-                        "lemonade" +
-                        "iced tea" +
-                        "water");
-        String drinkType = myScanner.nextLine();
-        Drink drink = new Drink(drinkChoice, drinkType);
-        order.addItem(drink);
+                System.out.println("Please select the drink size:\n" +
+                        "Small\n" +
+                        "Medium\n" +
+                        "Large\n");
+                String drinkChoice = myScanner.nextLine();
+                System.out.println("Please select drink type:\n " +
+                        "cola\n" +
+                        "lemonade\n" +
+                        "iced tea\n" +
+                        "water\n");
+                String drinkType = myScanner.nextLine();
+                Drink drink = new Drink(drinkChoice, drinkType);
+                order.addItem(drink);
 
 
             } else if (orderChoice.equalsIgnoreCase("3")) {
-                System.out.println("Please select the type of salsa you want:" +
-                        "mild salsa" +
-                        "medium salsa" +
-                        "hot salsa");
-        String salsaChoice = myScanner.nextLine();
-        ChipsAndSalsa chips = new ChipsAndSalsa(salsaChoice);
-        order.addItem(chips);
+                System.out.println("Please select the type of salsa you want:\n" +
+                        "mild salsa\n" +
+                        "medium salsa\n" +
+                        "hot salsa\n");
+                String salsaChoice = myScanner.nextLine();
+                ChipsAndSalsa chips = new ChipsAndSalsa(salsaChoice);
+                order.addItem(chips);
 
             } else if (orderChoice.equalsIgnoreCase("4")) {
-                if(order.getDescription().isEmpty()){
+                if (order.getDescription().isEmpty()) {
                     System.out.println("Oops, we cannot checkout an empty order!");
                 }
-                if(!order.getDescription().isEmpty()){
+                if (!order.getDescription().isEmpty()) {
                     System.out.println("Taco Bliss Recept");
                     System.out.println(order.getDescription());
                     System.out.println("Total: " + order.getTotal());
                     ReceiptWriter receiptWriter = new ReceiptWriter();
                     receiptWriter.saveReceipt(order);
                 }
-                
+
+
+            } else if (orderChoice.equalsIgnoreCase("0")) {
+                System.out.println("You have canceled your order and will be returning to the home screen");
+
+            } else if (choice.equals("0")) {
+                System.out.println("You have exited the Application");
             }
 
-        }
-        else if (choice.equals("0")){
-            System.out.println("You have exited the Application");
-        }
 
-
+        }
     }
 }
