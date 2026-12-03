@@ -64,13 +64,6 @@ public class Taco extends MenuItem {
 
 
 
-
-
-
-
-
-
-
         }
         return price;
     }
@@ -82,6 +75,6 @@ public class Taco extends MenuItem {
 
     @Override
     public String getDescription() {
-        return "";
+        return shellType + " " + size + "taco" + toppings;
     }
 }

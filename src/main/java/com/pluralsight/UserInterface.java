@@ -32,7 +32,7 @@ public class UserInterface {
 
             if (orderChoice.equals("1")) {
                 System.out.println("Select your shell:\n" +
-                        " corn\n" +
+                        "corn\n" +
                         "flour\n" +
                         "hard shell\n" +
                         "bowl\n");
@@ -56,7 +56,7 @@ public class UserInterface {
                 ArrayList<String> extraMeats = new ArrayList<>();
                 String extraMeatChoice = "";
                 while (extraMeat.equalsIgnoreCase("yes")){
-                    System.out.println("Select extra meat:\ncarne asada\nal pastor\ncarnitas\nnpollo\nchorizo\npescado\n");
+                    System.out.println("Select extra meat:\ncarne asada\nal pastor\ncarnitas\npollo\nchorizo\npescado\n");
                     extraMeatChoice = myScanner.nextLine();
                     extraMeats.add(extraMeatChoice);
                     System.out.println("Would you like extra meat? Answer with yes or no.");
@@ -76,7 +76,7 @@ public class UserInterface {
                 ArrayList<String>extraCheeses = new ArrayList<>();
                 String extraCheeseChoice = "";
                 while (extraCheese.equalsIgnoreCase("yes")){
-                    System.out.println("Select extra cheese.\nqueso fresco\noaxaca\ncotija\nchedar\n");
+                    System.out.println("Select extra cheese.\nqueso fresco\noaxaca\ncotija\ncheddar\n");
                     extraCheeseChoice = myScanner.nextLine();
                     extraCheeses.add(extraCheeseChoice);
                     System.out.println("Would you like extra cheese? Answer yes or no.");
@@ -119,13 +119,19 @@ public class UserInterface {
 
                 }
 
-
-
-
                 taco.addTopping(new RegularTopping(sauceChoice));
                 taco.addTopping(new RegularTopping(toppingsChoice));
 
                 order.addItem(taco);
+                System.out.println(order.getDescription());
+                System.out.println("Would you like to add another order? yes or no?");
+                String anotherChoice = myScanner.nextLine();
+                if (anotherChoice.equalsIgnoreCase("no"));
+                System.out.println("Taco Bliss receipt");
+                System.out.println(order.getDescription());
+                System.out.println("Total: " + order.getTotal());
+               new ReceiptWriter().saveReceipt(order);
+
 
 
             } else if (orderChoice.equalsIgnoreCase("2")) {
