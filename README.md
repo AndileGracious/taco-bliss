@@ -106,8 +106,11 @@
      screen straight to a .gif. Keep it under 10 seconds and under 10 MB, save it into `images`. -->
 
 ![Main menu](images/menu.png)
+<img width="1823" height="989" alt="Screenshot 2026-12-03 175718" src="https://github.com/user-attachments/assets/f015d84b-54b4-4d9e-89fe-5994b04faff8" />
+<img width="1776" height="1001" alt="Screenshot 2026-12-03 175741" src="https://github.com/user-attachments/assets/2382c6de-478c-4c7b-8978-efd635afa439" />
 
-![One feature in action](images/feature.png)
+
+
 
 ## A piece of code I am proud of
 
