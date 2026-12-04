@@ -17,6 +17,11 @@
 
 ![Class Diagram](images/class-diagram.png)
 https://app.diagrams.net/?libs=general;uml
+<img width="995" height="783" alt="Screenshot 2026-12-04 084745" src="https://github.com/user-attachments/assets/8ee6c4b5-709f-409a-a0bb-9453bd0f0005" />
+<img width="989" height="716" alt="Screenshot 2026-12-04 084826" src="https://github.com/user-attachments/assets/9995d67f-c066-4983-b3bf-4c5a995e4d53" />
+
+
+
 
 
 
