@@ -1,0 +1,5 @@
+Taco Bliss Receipt
+smalllemonade Drink
+largewater Drink
+
+Total: 5.00

@@ -1,0 +1,4 @@
+Taco Bliss Receipt
+corn Singletaco[pescado, cotija, chipotle, corn]
+
+Total: 3.50

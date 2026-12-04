@@ -1,0 +1,5 @@
+Taco Bliss Receipt
+bowl Singletaco[pollo, polloextra, cheddar, cotijaextra, habanero, jalapeno]
+SmallWater Drink
+
+Total: 5.50

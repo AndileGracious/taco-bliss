@@ -24,7 +24,6 @@ public class ReceiptWriter {
             String fileName = now.format(formatter) + ".txt";
             FileWriter fileWriter = new FileWriter("receipts/" + fileName);
 
-
             fileWriter.write("Taco Bliss Receipt\n");
             fileWriter.write(order.getDescription() + "\n");
             fileWriter.write("Total: " + order.getTotal() + "\n");

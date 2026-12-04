@@ -1,0 +1,5 @@
+Taco Bliss Receipt
+corn Singletaco[pollo, polloextra, cheddar, diablo, corn]
+Largecola Drink
+
+Total: 6.50
