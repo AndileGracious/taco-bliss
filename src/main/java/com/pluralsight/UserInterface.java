@@ -1,5 +1,9 @@
 package com.pluralsight;
 
+import com.pluralsight.toppings.Cheese;
+import com.pluralsight.toppings.Meat;
+import com.pluralsight.toppings.RegularTopping;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -7,8 +11,11 @@ public class UserInterface {
     public static void main(String[] args) {
 // HOME SCREEN
 // Used Scanner method to prompt the user for input(Choice)
-// Use the if statement to show what will happen next
-// Order Screen options included in the choice 1 option
+// Use the if statement have each choice run differently
+// Created order variable, place it on top of all methods so that everything I build below can call on the same order
+// Created a while loop with a boolean keepRunning = true
+// While keep running is true, the loop keeps running to show Home screen and takes the user to the order screen
+// When keep running becomes false, the loop stops and exits the application
 
 
         System.out.println("Hello! Welcome to our Taco Bliss. Please select an option: ");
@@ -25,7 +32,12 @@ public class UserInterface {
                 keepRunning = false;
 
             }
-
+// ORDER SCREEN
+//Continue with the while loop to loop through order screen as long as keepOrdering = true
+//Create ArrayList for meat and cheese to hold many kinds
+//Create a new while loop that will keep bringing meat and cheese options all over again as long as response to extra is yes
+//Use a for each loop to go through the toppings list, one by one and add to the taco the one picked
+// Use for each loop to add meat and cheese to the taco. For each loop makes it possible to loop through every option to add extra
 
             if (choice.equals("1")) {
                 boolean keepOrdering = true;

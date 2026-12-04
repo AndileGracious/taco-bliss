@@ -1,8 +1,10 @@
-package com.pluralsight;
+package com.pluralsight.toppings;
+
+import com.pluralsight.Topping;
 
 import java.math.BigDecimal;
 
-public class Sauce extends Topping{
+public class Sauce extends Topping {
 
     public Sauce(String name) {
         super(name);
