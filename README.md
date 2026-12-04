@@ -1,18 +1,12 @@
 # Taco Bliss
 
-<!-- HOW TO USE THIS TEMPLATE
-     Save it as README.md at the root of your project, next to pom.xml. Replace every comment like this one
-     with your own text; comments do not show on GitHub, so what you leave untouched shows as an empty heading.
-     Two sections are optional and say so: Class Diagram, and Data and configuration. When your project does not
-     need one, delete the whole section, heading included. Every other section stays. -->
-
-<!-- One sentence under the title: what the app is, for whom.
-     Example: A console app that keeps a store's inventory in a csv file and lets a clerk search it. -->
-
 ## Description of the Project
 
-<!-- Three to five sentences. What the application does, who uses it, what problem it solves.
-     Write it for someone who has never seen the workbook: a recruiter, a classmate, you in six months. -->
+- Taco Bliss is a console ap that lets a customer build their own taco order.
+- The customers choose a taco or a drink or chips and salsa or all at the same time, then checks out and gets a receipt.
+- This reduces the workload for the workers by since they wont have to write orders on paper.
+- It solves the problem of messy orders by keeping the order in one place and saving each receipt as a dated file.
+
 
 ## Class Diagram
 
@@ -24,16 +18,12 @@
 
 ## Features
 
-<!-- One bullet per thing the app can do, in the order of your menu. Mark bonuses.
-     For an API (Capstone 3), one line per endpoint instead: method, path, what it does.
-     Be honest: list what works. If something is half done, say so under Future Work instead.
-     Example:
-     - Shows every product in the store
-     - Searches products by name (bonus) -->
 
-- 
-- 
-- 
+- Home Screen with 1 New Order and 0 Exit
+- Order Screen with Taco, Drink, Chips and Salsa, Checkout, and Cancel
+- Taco with shell, size, covered, and extra meat and extra cheese
+- Checkout that prints a receipt and saves it as a dated file in receipts folder
+- Cancel that goes back to Home without saving
 
 ## User Stories
 
@@ -65,24 +55,7 @@
 - Java 17 (Amazon Corretto), the version used in class.
 - IntelliJ IDEA Community Edition: <https://www.jetbrains.com/idea/download/>
 
-### Running the application
 
-1. Clone this repository, or download it as a zip and unzip it.
-2. In IntelliJ: File > Open, pick the project folder (the one that holds `pom.xml`), press Open.
-3. Wait for IntelliJ to finish indexing (progress bar at the bottom).
-4. Open `src/main/java/com/pluralsight/YourMainClassName.java`. <!-- replace YourMainClassName with the class that has main -->
-5. Right-click inside the file and choose Run 'YourMainClassName.main()'.
-
-### Data and configuration
-
-<!-- OPTIONAL. Anything the program needs that is not code: data files and where they must sit, files the
-     program creates, a database script to run first, a settings file to edit (connection, port).
-     If there is nothing, delete this subsection, heading included.
-     Example:
-     - `inventory.csv` sits at the project root, next to `pom.xml`. The program reads it at start.
-     - `logs.txt` is created by the program at the project root on the first run. -->
-
-- 
 
 ## Technologies Used
 
@@ -92,18 +65,6 @@
 
 ## Demo
 
-<!-- Pictures of the app running: the console for a console app, Insomnia or Swagger for an API.
-     Screenshots are enough; a GIF is a bonus.
-     1. Create a folder named `images` at the project root, next to `pom.xml`.
-     2. Take screenshots of the app in the IntelliJ console (the menu, one feature, one error message):
-          Windows: Win + Shift + S, drag a rectangle, then paste into Paint and save as PNG, or open the
-                   notification and save. Save into the `images` folder.
-          Mac:     Shift + Cmd + 4, drag a rectangle. The file lands on the Desktop; move it into `images`.
-     3. Name the files by what they show: `images/menu.png`, `images/search.png`.
-     4. Reference each one below with a relative path. No spaces in file names.
-     5. Commit the images with the rest of your work (Git > Commit shows them as unversioned files: tick them).
-     Optional GIF: LICEcap (free, Windows and Mac, <https://www.cockos.com/licecap/>) records a region of the
-     screen straight to a .gif. Keep it under 10 seconds and under 10 MB, save it into `images`. -->
 
 ![Main menu](images/menu.png)
 <img width="1823" height="989" alt="Screenshot 2026-12-03 175718" src="https://github.com/user-attachments/assets/f015d84b-54b4-4d9e-89fe-5994b04faff8" />
@@ -124,26 +85,26 @@
 
 ## Future Work
 
-<!-- What you would add or fix next, one bullet each. Unfinished bonuses belong here. -->
 
-- 
-- 
+- To do bonus
+
 
 ## Resources
 
 <!-- What helped you: the workbook, the week's hub pages, a tutorial, a documentation page. Real links. -->
 
 - Java YearUp Fall 2026 hub: <https://raymaroun.github.io/yearup-java-fall2026/>
-- 
+
 
 ## Author
 
-<!-- Your name and, if you like, your GitHub profile link. For a team workshop, one line per person with what each one built. -->
 
-- **Your Name**
+ **ANDILE NCUBE**
 
 ## Thanks
 
 <!-- Optional. The people who helped: the instructor, a classmate who debugged with you, a mentor. -->
 
-- Thank you to ... for ...
+- Thank you to Raymond for being an amazing instructor.
+- Thank you to Walter for tutoring me.
+- Thank you to my classmate Tony for helping me.
